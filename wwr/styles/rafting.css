@@ -448,7 +448,7 @@ footer p {
 .grid-trips {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    margin: 1rem 0 1rem 3rem;
+    margin: 1rem 0 1rem 4rem;
 }
 
 .grid-trips p {
@@ -457,7 +457,7 @@ footer p {
 }
 
 .trip1 {
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.75rem;
 }
 
 .trip1 img,
@@ -473,26 +473,6 @@ footer p {
     box-shadow: 5px 5px 5px gray;
     border-radius: 5px;
     margin-bottom: 10px;
-}
-
-.trip2 {
-    margin: 0.25rem;
-}
-
-.trip3 {
-    margin: 0.25rem;
-}
-
-.trip4 {
-    margin: 0.25rem;
-}
-
-.trip5 {
-    margin: 0.25rem;
-}
-
-.trip6 {
-    margin: 0.25rem;
 }
 
 .bullet {
