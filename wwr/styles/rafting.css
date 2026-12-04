@@ -1,4 +1,4 @@
-/* 03 December 2026 */
+/* 04 December 2026 */
 
 :root {
     --primary-color: #98CBD9;
@@ -118,6 +118,11 @@ article {
     color: black;
 }
 
+article p {
+    margin: 0.5rem;
+    padding: 0;
+}
+
 section p {
     position: relative;
 }
@@ -203,6 +208,15 @@ footer p {
     background-color: var(--secondary-color);
     color: #fff;
     top: 15px;
+}
+
+.abouth2 {
+    font-size: 20px;
+    background-color: transparent;
+    display: flex;
+    justify-content: flex-start;
+    margin: 0;
+    padding: 0 0.25rem;
 }
 
 .contacth1 {
