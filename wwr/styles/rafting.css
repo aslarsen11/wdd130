@@ -272,7 +272,6 @@ footer p {
 .grid-contact {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: repeat(3fr);
     padding-bottom: 1rem;
 }
 
